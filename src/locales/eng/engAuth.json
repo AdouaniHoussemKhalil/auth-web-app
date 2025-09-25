@@ -1,0 +1,33 @@
+{
+    "login": {
+      "title": "Login",
+      "button": "Login",
+      "emailLabel": "Email address",
+      "passwordLabel": "Password",
+      "forgotPasswordLink": "Forgot password?",
+      "noAccountText": "Don't have an account?",
+      "registerLinkText": "Sign up"
+    },
+    "register": {
+      "title": "Sign up",
+      "button": "Sign up",
+      "description": "Create your account to access all features.",
+      "firstNameLabel": "First name",
+      "lastNameLabel": "Last name",
+      "emailLabel": "Email address",
+      "passwordLabel": "Password",
+      "confirmPasswordLabel": "Confirm password",
+      "alreadyHaveAccount": "Already have an account?",
+      "loginLinkText": "Login"
+    },
+    "passwordReset": {
+      "resetPasswordTitle": "Reset Password",
+      "confirmationCodePrompt": "Enter the confirmation code received (6 digits).",
+      "validateCodeButton": "Validate code",
+      "forgotPasswordTitle": "Forgot Password",
+      "forgotPasswordPrompt": "Enter your email address to reset your password.",
+      "resetPasswordButton": "Reset password",
+      "rememberPasswordText": "Remember your password?",
+      "loginLinkText": "Login"
+    }
+}

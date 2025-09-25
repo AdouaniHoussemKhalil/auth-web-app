@@ -1,0 +1,87 @@
+{
+    "login": {
+      "title": "Se connecter",
+      "button": "Se connecter",
+      "emailLabel": "Adresse e-mail",
+      "passwordLabel": "Mot de passe",
+      "forgotPasswordLink": "Mot de passe oublié ?",
+      "noAccountText": "Pas encore de compte?",
+      "registerLinkText": "S'inscrire"
+    },
+    "register": {
+      "title": "S'inscrire",
+      "button": "S'inscrire",
+      "description": "Créez votre compte pour accéder à toutes les fonctionnalités.",
+      "firstNameLabel": "Prénom",
+      "lastNameLabel": "Nom",
+      "emailLabel": "Adresse e-mail",
+      "passwordLabel": "Mot de passe",
+      "confirmPasswordLabel": "Confirmer le mot de passe",
+      "alreadyHaveAccount": "Déjà un compte ?",
+      "loginLinkText": "Se connecter"
+    },
+    "passwordReset": {
+      "resetPasswordTitle": "Réinitialiser le mot de passe",
+      "confirmationCodePrompt": "Entrez le code de confirmation reçu (6 chiffres).",
+      "validateCodeButton": "Valider le code",
+      "forgotPasswordTitle": "Mot de passe oublié",
+      "forgotPasswordPrompt": "Entrez votre adresse e-mail pour réinitialiser votre mot de passe.",
+      "resetPasswordButton": "Réinitialiser le mot de passe",
+      "rememberPasswordText": "Vous vous souvenez de votre mot de passe ?",
+      "loginLinkText": "Se connecter",
+      "emailLabel": "Adresse e-mail",
+      "newPasswordLabel": "Nouveau mot de passe",
+      "confirmPasswordLabel": "Confirmer le mot de passe",
+      "validateButton": "Enregistrer",
+      "toastSuccessMessage": "Mot de passe modifée avec succée ."
+    },
+    "updateProfile" : {
+      "firstNameLabel": "Nom",
+      "lastNameLabel": "Prénom",
+      "submitButton": "Mettre à jour",
+      "toastSuccessMessage": "Informations modifées avec succée.",
+      "toastErrorMessage": "Une erreur se produite lors de modification.",
+      "title": "Modifier votre profile",
+      "tabPassword": "Modifer mot de passe",
+      "tabProfile": "Modifier Informations",
+      "oldPasswordLabel":"Ancien mot de passe",
+      "newPasswordLabel": "Nouveau mot de passe",
+      "confirmPasswordLabel":"Confirmer mot de passe"
+    },
+    "userMenu": {
+      "updateProfile": "Modifier profile",
+      "logout": "Deconnexion"
+    },
+    "formErrors": {
+      "invalidCredentials": "Adresse ou mot de passe invalide",
+      "invalidResetCode": "Code non valide",
+      "expiredResetCode": "Code expiré",
+      "invalidExpirationDate": "Date d'expiration non valide",
+      "userNotExist": "L'utilisateur n'existe pas.",
+      "password": {
+        "passwordMissingSpecial": "mot de passe doit contenir des charactéres spécieaux.",
+        "passwordMissingUppercase": "mot de passe doit contenir des lettres majuscules.",
+        "passwordMissingLowerCase": "mot de passe doit contenir des lettres minuscules.",
+        "passwordLength": "mot de passe doit contenir au moins 8 charactéres.",
+        "passwordMissingNumber": "mot de passe doit contenir des numéros."
+      },
+      "email": {
+        "invalidEmail" : "l'adresse email est n'est pas valide."
+      },
+      "firstName": {
+        "firstNameLength": "le nom doit contenir au moins 3 charactéres"
+      },
+      "lastName": {
+        "lastNameLength": "le prénom doit contenir au mois 3 charactéres"
+      },
+      "fields": {
+        "password" :"Mot de passe",
+        "email": "Email",
+        "firstName": "Nom",
+        "lastName" : "Prénom"
+      },
+      "userAlreadyExists": "l'utilisateur existe déja.",
+      "unknownError" : "un erreur s'est produit , veuillez réssayez."
+    }
+  }
+  
